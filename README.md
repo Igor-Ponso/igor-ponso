@@ -120,7 +120,7 @@ A full-stack app to manage anonymous gift exchanges among friends or colleagues.
 ## 🔬 Random Curiosity of the Day
 
 <!--START_SECTION:curiosity-->
-🧠 Jesus wept (John 11:35) is the shortest verse in the Bible — revealing Christ's humanity.
+🧠 In Biblical Hebrew, the word for ‘soul’ (נפש - nephesh) is used for both humans and animals — reflecting the breath of life given by God (Genesis 2:7).
 <!--END_SECTION:curiosity-->
 
 ---
