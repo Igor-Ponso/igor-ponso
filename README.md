@@ -128,9 +128,9 @@ A full-stack app to manage anonymous gift exchanges among friends or colleagues.
 ## ✨ Verse of the Day
 
 <!--START_SECTION:bibleverse-->
-📖 _"Jesus answered, 'I am the way and the truth and the life. No one comes to the Father except through me.'"_  
-— John 14:6 (NIV)
-💡 _Today’s encouragement: **Exclusive Truth**_
+📖 _"You will keep in perfect peace those whose minds are steadfast, because they trust in you."_  
+— Isaiah 26:3 (NIV)
+💡 _Today’s encouragement: **Perfect Peace**_
 
 🔁 _A new verse every day — come back tomorrow!_
 <!--END_SECTION:bibleverse-->
