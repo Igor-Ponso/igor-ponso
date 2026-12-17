@@ -128,9 +128,9 @@ A full-stack app to manage anonymous gift exchanges among friends or colleagues.
 ## ✨ Verse of the Day
 
 <!--START_SECTION:bibleverse-->
-📖 _"Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!"_  
-— 2 Corinthians 5:17 (NIV)
-💡 _Today’s encouragement: **New Life in Christ**_
+📖 _"He humbled himself by becoming obedient to death—even death on a cross! Therefore God exalted him to the highest place and gave him the name that is above every name."_  
+— Philippians 2:5–11 (NIV)
+💡 _Today’s encouragement: **The Humility and Glory of Christ**_
 
 🔁 _A new verse every day — come back tomorrow!_
 <!--END_SECTION:bibleverse-->
