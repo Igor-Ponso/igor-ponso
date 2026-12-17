@@ -120,7 +120,7 @@ A full-stack app to manage anonymous gift exchanges among friends or colleagues.
 ## 🔬 Random Curiosity of the Day
 
 <!--START_SECTION:curiosity-->
-🧠 Octopuses have three hearts, and their blood is blue due to copper-based hemocyanin.
+🧠 The Earth's rotation is gradually slowing — by about 17 milliseconds every 100 years.
 <!--END_SECTION:curiosity-->
 
 ---
