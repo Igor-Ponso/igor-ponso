@@ -128,9 +128,9 @@ A full-stack app to manage anonymous gift exchanges among friends or colleagues.
 ## ✨ Verse of the Day
 
 <!--START_SECTION:bibleverse-->
-📖 _"If you declare with your mouth, 'Jesus is Lord,' and believe in your heart that God raised him from the dead, you will be saved. For it is with your heart that you believe and are justified, and it is with your mouth that you profess your faith and are saved."_  
-— Romans 10:9–10 (NIV)
-💡 _Today’s encouragement: **Confession and Faith**_
+📖 _"Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!"_  
+— 2 Corinthians 5:17 (NIV)
+💡 _Today’s encouragement: **New Life in Christ**_
 
 🔁 _A new verse every day — come back tomorrow!_
 <!--END_SECTION:bibleverse-->
